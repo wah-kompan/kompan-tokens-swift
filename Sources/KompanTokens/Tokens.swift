@@ -169,6 +169,7 @@ public class Tokens {
     public static let colorCallOutsRopeAndClimbingFrontrunner = UIColor(red: 0.165, green: 0.200, blue: 0.478, alpha: 1)
     public static let colorCallOutsRopeAndClimbingKorsvangen = UIColor(red: 0.463, green: 0.004, blue: 0.227, alpha: 1)
     public static let colorCallOutsRopeAndClimbingLegacy = UIColor(red: 0.235, green: 0.612, blue: 0.843, alpha: 1)
+    public static let colorCallOutsTwinProductTwinProduct = UIColor(red: 0.302, green: 0.000, blue: 0.012, alpha: 1)
     public static let colorFgBrand = UIColor(red: 0.859, green: 0.102, blue: 0.141, alpha: 1)
     public static let colorFgErrorPrimary = UIColor(red: 0.592, green: 0.004, blue: 0.035, alpha: 1)
     public static let colorFgErrorSecondary = UIColor(red: 0.859, green: 0.102, blue: 0.141, alpha: 1)
@@ -210,6 +211,11 @@ public class Tokens {
     public static let colorInputFgSecondaryDisabled = UIColor(red: 0.082, green: 0.082, blue: 0.086, alpha: 0.10196078431372549)
     public static let colorInputFgSelected = UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 1)
     public static let colorInputFgTertiary = UIColor(red: 0.082, green: 0.082, blue: 0.086, alpha: 0.4)
+    public static let colorPaginationFgCurrent = UIColor(red: 0.765, green: 0.043, blue: 0.082, alpha: 1) /** PM-825 interactive pagination foreground; alias shared semantic role. Approved contrast requirement: at least 3:1 on supported adjacent surfaces. */
+    public static let colorPaginationFgDefault = UIColor(red: 0.082, green: 0.082, blue: 0.086, alpha: 0.5019607843137255) /** PM-825 interactive pagination foreground; alias shared semantic role. Approved contrast requirement: at least 3:1 on supported adjacent surfaces. */
+    public static let colorPaginationFgHover = UIColor(red: 0.082, green: 0.082, blue: 0.086, alpha: 0.6)
+    public static let colorPaginationFgPressed = UIColor(red: 0.082, green: 0.082, blue: 0.086, alpha: 0.8)
+    public static let colorPaginationFocusRing = UIColor(red: 0.765, green: 0.043, blue: 0.082, alpha: 1)
     public static let colorPlayValuesCognitive = UIColor(red: 0.957, green: 0.792, blue: 0.078, alpha: 1) /** Semantic color for cognitive Play Value. Direct primitive aliases preserve the source component Light/Dark mapping. Source: https://www.figma.com/design/c4IIdLwOTmH1iCqyhCd7W4?node-id=4-3300. Cognitive follows the updated yellow scale. Bind consumers to this token to maintain the Play Value mapping centrally. */
     public static let colorPlayValuesCreative = UIColor(red: 0.859, green: 0.102, blue: 0.141, alpha: 1) /** Semantic color for creative Play Value. Direct primitive aliases preserve the source component Light/Dark mapping. Source: https://www.figma.com/design/c4IIdLwOTmH1iCqyhCd7W4?node-id=4-3402. Cognitive follows the updated yellow scale. Bind consumers to this token to maintain the Play Value mapping centrally. */
     public static let colorPlayValuesPhysical = UIColor(red: 0.000, green: 0.529, blue: 0.365, alpha: 1) /** Semantic color for physical Play Value. Direct primitive aliases preserve the source component Light/Dark mapping. Source: https://www.figma.com/design/c4IIdLwOTmH1iCqyhCd7W4?node-id=4-3026. Cognitive follows the updated yellow scale. Bind consumers to this token to maintain the Play Value mapping centrally. */
@@ -816,6 +822,7 @@ public class Tokens {
     public static let containerGapContentCardsMd = CGFloat(16)
     public static let containerGapContentCardsSm = CGFloat(8)
     public static let containerGapContentCardsXl = CGFloat(32)
+    public static let containerGapContentCardsXs = CGFloat(4)
     public static let containerGapNeg2xl = CGFloat(-64)
     public static let containerGapNeg3xl = CGFloat(-96)
     public static let containerGapNeg4xl = CGFloat(-128)
@@ -1167,6 +1174,7 @@ public class Tokens {
     public static let screenContainerGapContentCardsMd = CGFloat(16)
     public static let screenContainerGapContentCardsSm = CGFloat(8)
     public static let screenContainerGapContentCardsXl = CGFloat(32)
+    public static let screenContainerGapContentCardsXs = CGFloat(4)
     public static let screenContainerGapNeg2xl = CGFloat(-64)
     public static let screenContainerGapNeg3xl = CGFloat(-96)
     public static let screenContainerGapNeg4xl = CGFloat(-128)
